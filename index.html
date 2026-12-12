@@ -5,7 +5,7 @@
 
     <meta charset="UTF-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta name="keywords" content="Kinerja Lintas Nusantara, IT Solution, Software Development, AI, Security Barrier, Keamanan Gedung, Peralatan Penjinak Bom, Kendaraan Khusus, Perlengkapan Khusus TNI/POLRI">
+    <meta name="keywords" content="Kinerja Lintas Nusantara, IT Solution, Software Development, AI, Security Barrier, Keamanan Gedung, Peralatan Penjinak Bom, Kendaraan Khusus, Perlengkapan Khusus TNI/POLRI, Tactical Equipment, Safety Equipment">
     <meta name="description" content="Kinerja Lintas Nusantara bergerak di bidang IT Solution, Software Development, AI, Security Barrier, Keamanan Gedung, Peralatan Penjinak Bom, Kendaraan Khusus, serta perlengkapan khusus TNI/POLRI dan memberikan Solusi dan Layanan terbaik kepada customer.">
     <meta name="author" content="Abdurrahman Grahadi Maulana">
     <meta name="robots" content="index, follow">
@@ -29,7 +29,7 @@
     <meta property="og:type" content="website">
     <meta property="og:locale" content="id_ID">
     <meta property="og:locale:alternate" content="en_US">
-    
+
     <title>PT Kinerja Lintas Nusantara</title>
 
     <!-- Favicons -->
@@ -51,13 +51,231 @@
     <!-- Main CSS File -->
     <link href="assets/css/main.css" rel="stylesheet">
 
-    <!-- =======================================================
-    * Template Name: QuickStart
-    * Template URL: https://bootstrapmade.com/quickstart-bootstrap-startup-website-template/
-    * Updated: Aug 07 2024 with Bootstrap v5.3.3
-    * Author: BootstrapMade.com
-    * License: https://bootstrapmade.com/license/
-    ======================================================== -->
+    <!-- Structured Data (JSON-LD) untuk SEO -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "PT Kinerja Lintas Nusantara",
+            "url": "https://kinerjaln.com/",
+            "logo": "https://kinerjaln.com/assets/img/KLN-logo.png",
+            "foundingDate": "2017",
+            "email": "nusantarakinerjalintas@yahoo.com",
+            "telephone": "+62-21-23095400",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Ruko Plaza de Lumina Blok A10, Jl. Outer Ring Road, Kel. Duri Kosambi, Kec. Cengkareng",
+                "addressLocality": "Jakarta Barat",
+                "addressRegion": "DKI Jakarta",
+                "addressCountry": "ID"
+            }
+        }
+    </script>
+
+    <style>
+        /*--------------------------------------------------------------
+        # Products Section (Selaras dengan Tema QuickStart)
+        --------------------------------------------------------------*/
+        .products .products-filters {
+            padding: 0;
+            margin: 0 auto 36px auto;
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .products .products-filters li {
+            cursor: pointer;
+            padding: 8px 22px;
+            font-family: var(--heading-font);
+            font-size: 14px;
+            font-weight: 600;
+            line-height: 1.4;
+            color: var(--heading-color);
+            background-color: var(--surface-color);
+            border: 1px solid color-mix(in srgb, var(--default-color), transparent 85%);
+            border-radius: 50px;
+            transition: 0.3s;
+            user-select: none;
+        }
+
+        .products .products-filters li:hover,
+        .products .products-filters li.filter-active {
+            color: var(--contrast-color);
+            background-color: var(--accent-color);
+            border-color: var(--accent-color);
+        }
+
+        .products .product-item.is-hidden {
+            display: none;
+        }
+
+        .products .product-card {
+            background-color: var(--surface-color);
+            border: 1px solid color-mix(in srgb, var(--default-color), transparent 85%);
+            border-radius: 10px;
+            overflow: hidden;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            transition: 0.3s;
+        }
+
+        .products .product-card:hover {
+            box-shadow: 0px 0 20px rgba(0, 0, 0, 0.1);
+            border-color: color-mix(in srgb, var(--accent-color), transparent 55%);
+        }
+
+        .products .product-img {
+            aspect-ratio: 10 / 10;
+            overflow: hidden;
+            background-color: color-mix(in srgb, var(--accent-color), transparent 94%);
+        }
+
+        .products .product-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .products .product-body {
+            padding: 22px 24px 24px 24px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .products .product-category {
+            font-family: var(--heading-font);
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--accent-color);
+            margin-bottom: 6px;
+        }
+
+        .products .product-body h3 {
+            font-size: 19px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--heading-color);
+        }
+
+        .products .product-body p {
+            font-size: 14px;
+            color: color-mix(in srgb, var(--default-color), transparent 35%);
+            margin-bottom: 18px;
+        }
+
+        .products .product-learn-more {
+            margin-top: auto;
+            align-self: flex-start;
+            background: none;
+            border: 0;
+            padding: 0;
+            font-family: var(--heading-font);
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--accent-color);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .products .product-learn-more:hover {
+            gap: 10px;
+        }
+
+        /* Modal Detail Produk selaras tema QuickStart */
+        .product-modal .modal-content {
+            background-color: var(--surface-color);
+            color: var(--default-color);
+            border-radius: 15px;
+            border: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
+            box-shadow: 0px 0 25px rgba(0, 0, 0, 0.12);
+        }
+
+        .product-modal .product-modal-badge {
+            display: inline-block;
+            font-family: var(--heading-font);
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--accent-color);
+            background-color: color-mix(in srgb, var(--accent-color), transparent 88%);
+            padding: 4px 12px;
+            border-radius: 50px;
+            margin-bottom: 6px;
+        }
+
+        .product-modal .product-spec-table {
+            background-color: color-mix(in srgb, var(--accent-color), transparent 95%);
+            border: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .product-modal .product-spec-table table {
+            margin-bottom: 0;
+            font-size: 14px;
+        }
+
+        .product-modal .product-spec-table th {
+            width: 38%;
+            font-family: var(--heading-font);
+            font-weight: 700;
+            color: var(--heading-color);
+            background-color: transparent;
+            border-color: color-mix(in srgb, var(--default-color), transparent 90%);
+            padding: 10px 14px;
+            vertical-align: top;
+        }
+
+        .product-modal .product-spec-table td {
+            color: var(--default-color);
+            background-color: transparent;
+            border-color: color-mix(in srgb, var(--default-color), transparent 90%);
+            padding: 10px 14px;
+            vertical-align: top;
+        }
+
+        .product-modal .product-spec-table tr:last-child th,
+        .product-modal .product-spec-table tr:last-child td {
+            border-bottom: 0;
+        }
+
+        .product-modal .product-notes {
+            margin-bottom: 0;
+            padding-left: 1.25rem;
+            font-size: 14px;
+        }
+
+        .product-modal .product-notes li + li {
+            margin-top: 4px;
+        }
+
+        .product-modal .btn-theme-primary {
+            background-color: var(--accent-color);
+            color: var(--contrast-color);
+            border: 0;
+            border-radius: 50px;
+            padding: 9px 22px;
+            font-family: var(--heading-font);
+            font-weight: 500;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .product-modal .btn-theme-primary:hover {
+            background-color: color-mix(in srgb, var(--accent-color), transparent 15%);
+            color: var(--contrast-color);
+        }
+    </style>
 
 </head>
 
@@ -77,14 +295,13 @@
                     <li><a href="index.html#about">About</a></li>
                     <li><a href="index.html#features">Features</a></li>
                     <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#products">Products</a></li>
                     <li><a href="index.html#contact">Contact</a></li>
                 </ul>
                 <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
             </nav>
 
-            <a class="btn-getstarted"
-                href="https://wa.me/?phone=%2B6285767113554&text=Saya+tertarik+dan+ingin+mendapatkan+informasi+lebih+lanjut+tentang+penawaran+Anda."
-                target="_blank">WhatsApp</a>
+            <a class="btn-getstarted" href="https://wa.me/?phone=%2B6285767113554&text=Saya+tertarik+dan+ingin+mendapatkan+informasi+lebih+lanjut+tentang+penawaran+Anda." target="_blank">WhatsApp</a>
 
         </div>
     </header>
@@ -138,8 +355,7 @@
                             <div>
                                 <h4 class="title"><a href="#" class="stretched-link">Trusted Company, Proven Results</a></h4>
                                 <p class="description">
-                                    Delivering success with dedication and unwavering integrity.
-                                </p>
+                                    Delivering success with dedication and unwavering integrity.</p>
                             </div>
                         </div>
                     </div>
@@ -151,8 +367,7 @@
                             <div>
                                 <h4 class="title"><a href="#" class="stretched-link">Flexible Plans</a></h4>
                                 <p class="description">
-                                    Customized solutions tailored to fit your goals.
-                                </p>
+                                    Customized solutions tailored to fit your goals.</p>
                             </div>
                         </div>
                     </div>
@@ -164,8 +379,7 @@
                             <div>
                                 <h4 class="title"><a href="#" class="stretched-link">Your Needs, Met</a></h4>
                                 <p class="description">
-                                    Prioritizing your satisfaction with seamless execution.
-                                </p>
+                                    Prioritizing your satisfaction with seamless execution.</p>
                             </div>
                         </div>
                     </div>
@@ -177,8 +391,7 @@
                             <div>
                                 <h4 class="title"><a href="#" class="stretched-link">Collaboration</a></h4>
                                 <p class="description">
-                                    Together, we achieve more with shared expertise.
-                                </p>
+                                    Together, we achieve more with shared expertise.</p>
                             </div>
                         </div>
                     </div>
@@ -190,8 +403,7 @@
                             <div>
                                 <h4 class="title"><a href="#" class="stretched-link">Simplify Business, Amplify Growth</a></h4>
                                 <p class="description">
-                                    Streamline processes to unlock limitless opportunities.
-                                </p>
+                                    Streamline processes to unlock limitless opportunities.</p>
                             </div>
                         </div>
                     </div>
@@ -203,8 +415,7 @@
                             <div>
                                 <h4 class="title"><a href="#" class="stretched-link">Emphasizing Expertise and Reliability</a></h4>
                                 <p class="description">
-                                    Expert-driven solutions built on trust and precision.
-                                </p>
+                                    Expert-driven solutions built on trust and precision.</p>
                             </div>
                         </div>
                     </div>
@@ -216,8 +427,7 @@
                             <div>
                                 <h4 class="title"><a href="#" class="stretched-link">Concept to Completion</a></h4>
                                 <p class="description">
-                                    Guiding your vision to reality, every step.
-                                </p>
+                                    Guiding your vision to reality, every step.</p>
                             </div>
                         </div>
                     </div>
@@ -229,8 +439,7 @@
                             <div>
                                 <h4 class="title"><a href="#" class="stretched-link">Connect, Control, Conquer</a></h4>
                                 <p class="description">
-                                    Empowering you to lead with confidence and clarity.
-                                </p>
+                                    Empowering you to lead with confidence and clarity.</p>
                             </div>
                         </div>
                     </div>
@@ -242,8 +451,7 @@
                             <div>
                                 <h4 class="title"><a href="#" class="stretched-link">24/7 Fast Support</a></h4>
                                 <p class="description">
-                                    Round-the-clock assistance for uninterrupted progress.
-                                </p>
+                                    Round-the-clock assistance for uninterrupted progress.</p>
                             </div>
                         </div>
                     </div>
@@ -282,7 +490,6 @@
                         <p>
                             Kami berkomitmen untuk memberikan dukungan dan layanan terbaik kepada pelanggan, dengan instalasi dan konfigurasi yang dilakukan secara hati-hati dan detail. Selain itu, kami juga menyediakan berbagai produk keamanan dan perlindungan, termasuk Security Barrier, Keamanan Gedung, Peralatan Penjinak Bom, Kendaraan Khusus, serta Perlengkapan Khusus untuk TNI dan POLRI. Dengan fokus pada kualitas dan profesionalisme, kami siap memberikan solusi terbaik dalam berbagai bidang untuk memenuhi kebutuhan pelanggan kami.
                         </p>
-                        <!-- <a href="#" class="read-more"><span>Read More</span><i class="bi bi-arrow-right"></i></a> -->
                     </div>
 
                     <div class="col-md-6 col-lg-5 about-images" data-aos="fade-up" data-aos-delay="200">
@@ -310,33 +517,6 @@
         </section>
         <!-- /About Section -->
 
-        <!-- Clients Section -->
-        <!-- <section id="clients" class="clients section">
-            <div class="container" data-aos="fade-up">
-                <div class="row gy-4">
-                    <div class="col-xl-2 col-md-3 col-6 client-logo">
-                        <img src="assets/img/clients/client-1.png" class="img-fluid" alt="">
-                    </div>
-                    <div class="col-xl-2 col-md-3 col-6 client-logo">
-                        <img src="assets/img/clients/client-2.png" class="img-fluid" alt="">
-                    </div>
-                    <div class="col-xl-2 col-md-3 col-6 client-logo">
-                        <img src="assets/img/clients/client-3.png" class="img-fluid" alt="">
-                    </div>
-                    <div class="col-xl-2 col-md-3 col-6 client-logo">
-                        <img src="assets/img/clients/client-4.png" class="img-fluid" alt="">
-                    </div>
-                    <div class="col-xl-2 col-md-3 col-6 client-logo">
-                        <img src="assets/img/clients/client-5.png" class="img-fluid" alt="">
-                    </div>
-                    <div class="col-xl-2 col-md-3 col-6 client-logo">
-                        <img src="assets/img/clients/client-6.png" class="img-fluid" alt="">
-                    </div>
-                </div>
-            </div>
-        </section> -->
-        <!-- /Clients Section -->
-
         <!-- Features Section -->
         <section id="features" class="features section">
 
@@ -357,9 +537,7 @@
                                     <i class="bi bi-box-seam"></i>
                                     <div>
                                         <h4 class="d-none d-lg-block">Advanced Defense Solutions</h4>
-                                        <p>
-                                            Menawarkan peralatan canggih untuk keamanan nasional yang terpercaya.
-                                        </p>
+                                        <p>Menawarkan peralatan canggih untuk keamanan nasional yang terpercaya.</p>
                                     </div>
                                 </a>
                             </li>
@@ -368,9 +546,7 @@
                                     <i class="bi bi-brightness-high"></i>
                                     <div>
                                         <h4 class="d-none d-lg-block">Customized Security Systems</h4>
-                                        <p>
-                                            Sistem perlindungan inovatif untuk kebutuhan unik pelanggan.
-                                        </p>
+                                        <p>Sistem perlindungan inovatif untuk kebutuhan unik pelanggan.</p>
                                     </div>
                                 </a>
                             </li>
@@ -379,9 +555,7 @@
                                     <i class="bi bi-binoculars"></i>
                                     <div>
                                         <h4 class="d-none d-lg-block">Precision Navigation Technology</h4>
-                                        <p>
-                                            Navigasi masa depan dengan teknologi mutakhir dan presisi tinggi.
-                                        </p>
+                                        <p>Navigasi masa depan dengan teknologi mutakhir dan presisi tinggi.</p>
                                     </div>
                                 </a>
                             </li>
@@ -396,17 +570,14 @@
                             <div class="tab-pane fade active show" id="features-tab-1">
                                 <img src="assets/img/tabs-1.jpg" alt="" class="img-fluid">
                             </div>
-                            <!-- End Tab Content Item -->
 
                             <div class="tab-pane fade" id="features-tab-2">
                                 <img src="assets/img/tabs-2.jpg" alt="" class="img-fluid">
                             </div>
-                            <!-- End Tab Content Item -->
 
                             <div class="tab-pane fade" id="features-tab-3">
                                 <img src="assets/img/tabs-3.jpg" alt="" class="img-fluid">
                             </div>
-                            <!-- End Tab Content Item -->
                         </div>
 
                     </div>
@@ -435,7 +606,6 @@
                             <p>
                                 Nikmati kemudahan memantau sistem pertahanan dengan teknologi digital yang terintegrasi. Pantau keamanan, navigasi, dan perlengkapan khusus secara real-time, memastikan respons cepat dan pengambilan keputusan yang akurat di mana saja dan kapan saja.
                             </p>
-                            <a href="#" class="btn more-btn">Learn More</a>
                         </div>
                     </div>
 
@@ -461,7 +631,6 @@
                             <p>
                                 Solusi inovatif ini mendukung efisiensi dan perlindungan maksimal untuk berbagai kebutuhan keamanan Anda.
                             </p>
-                            <a href="#" class="btn more-btn">Learn More</a>
                         </div>
 
                     </div>
@@ -496,10 +665,7 @@
                             <i class="bi bi-activity icon"></i>
                             <div>
                                 <h3>Teknologi Masa Depan</h3>
-                                <p>
-                                    Memberikan layanan dengan fokus pada pengembangan perangkat berstandar tinggi.
-                                </p>
-                                <a href="javascript:void(0);" class="read-more stretched-link">Learn More <i class="bi bi-arrow-right"></i></a>
+                                <p>Memberikan layanan dengan fokus pada pengembangan perangkat berstandar tinggi.</p>
                             </div>
                         </div>
                     </div>
@@ -510,10 +676,7 @@
                             <i class="bi bi-broadcast icon"></i>
                             <div>
                                 <h3>Inovasi Tanpa Batas</h3>
-                                <p>
-                                    Menghadirkan solusi navigasi dengan teknologi mutakhir untuk mendukung keamanan dan efisiensi.
-                                </p>
-                                <a href="javascript:void(0);" class="read-more stretched-link">Learn More <i class="bi bi-arrow-right"></i></a>
+                                <p>Menghadirkan solusi navigasi dengan teknologi mutakhir untuk mendukung keamanan dan efisiensi.</p>
                             </div>
                         </div>
                     </div>
@@ -524,10 +687,7 @@
                             <i class="bi bi-easel icon"></i>
                             <div>
                                 <h3>Sistem Navigasi Terintegrasi</h3>
-                                <p>
-                                    Navigasi modern dengan teknologi digital untuk mendukung operasional harian.
-                                </p>
-                                <a href="javascript:void(0);" class="read-more stretched-link">Learn More <i class="bi bi-arrow-right"></i></a>
+                                <p>Navigasi modern dengan teknologi digital untuk mendukung operasional harian.</p>
                             </div>
                         </div>
                     </div>
@@ -538,10 +698,7 @@
                             <i class="bi bi-bounding-box-circles icon"></i>
                             <div>
                                 <h3>Peralatan Pertahanan Khusus</h3>
-                                <p>
-                                    Menyediakan perlengkapan navigasi dan pertahanan untuk kebutuhan TNI dan POLRI.
-                                </p>
-                                <a href="javascript:void(0);" class="read-more stretched-link">Learn More <i class="bi bi-arrow-right"></i></a>
+                                <p>Menyediakan perlengkapan navigasi dan pertahanan untuk kebutuhan TNI dan POLRI.</p>
                             </div>
                         </div>
                     </div>
@@ -552,10 +709,7 @@
                             <i class="bi bi-calendar4-week icon"></i>
                             <div>
                                 <h3>Keamanan Tanpa Kompromi</h3>
-                                <p>
-                                    Solusi keamanan gedung dan fasilitas yang dirancang untuk melindungi dengan optimal.
-                                </p>
-                                <a href="javascript:void(0);" class="read-more stretched-link">Learn More <i class="bi bi-arrow-right"></i></a>
+                                <p>Solusi keamanan gedung dan fasilitas yang dirancang untuk melindungi dengan optimal.</p>
                             </div>
                         </div>
                     </div>
@@ -566,10 +720,7 @@
                             <i class="bi bi-chat-square-text icon"></i>
                             <div>
                                 <h3>Komitmen Pelayanan Cepat</h3>
-                                <p>
-                                    Dukungan pelanggan 24/7 dengan instalasi dan konfigurasi detail.
-                                </p>
-                                <a href="javascript:void(0);" class="read-more stretched-link">Learn More <i class="bi bi-arrow-right"></i></a>
+                                <p>Dukungan pelanggan 24/7 dengan instalasi dan konfigurasi detail.</p>
                             </div>
                         </div>
                     </div>
@@ -581,6 +732,270 @@
 
         </section>
         <!-- /Services Section -->
+
+        <!-- Products Section -->
+        <section id="products" class="products section">
+
+            <!-- Section Title -->
+            <div class="container section-title" data-aos="fade-up">
+                <h2>Products</h2>
+                <p>Penyediaan Tactical equipment dan Safety equipment berstandar tinggi untuk kebutuhan operasional, pertahanan, dan keamanan fasilitas.</p>
+            </div>
+            <!-- End Section Title -->
+
+            <div class="container">
+
+                <!-- Products Filters -->
+                <ul class="products-filters" role="tablist" aria-label="Filter Kategori Produk" data-aos="fade-up" data-aos-delay="100">
+                    <li data-filter="*" class="filter-active" role="tab" tabindex="0" aria-selected="true">Semua</li>
+                    <li data-filter="filter-tactical" role="tab" tabindex="0" aria-selected="false">Tactical equipment</li>
+                    <li data-filter="filter-safety" role="tab" tabindex="0" aria-selected="false">Safety equipment</li>
+                </ul>
+                <!-- End Products Filters -->
+
+                <!-- Products Grid Container -->
+                <div class="row gy-4 products-container" data-aos="fade-up" data-aos-delay="200">
+
+                    <!-- Item: Combat Shirt Delta - Hijau Army (Tactical equipment) -->
+                    <div class="col-lg-4 col-md-6 product-item filter-tactical">
+                        <article class="product-card">
+                            <div class="product-img">
+                                <img src="assets/img/products/COMBAT SHIRT DELTA HIJAU ARMY.jpeg" alt="Combat Shirt Delta - Hijau Army" loading="lazy">
+                            </div>
+                            <div class="product-body">
+                                <span class="product-category">Tactical equipment</span>
+                                <h3>Combat Shirt Delta</h3>
+                                <p>Bahan Badan Kain Scuba & Lengan Kain Twill. Komposisi Bahan: Polyester 93%, Spandex 7%. Warna Hijau Army. Ukuran S–XXXXL.</p>
+                                <button type="button" class="product-learn-more btn-open-product" data-product-id="combat-shirt-delta-hijau-army">
+                                    Learn More <i class="bi bi-arrow-right"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- End Product Item -->
+
+                    <!-- Item: Combat Shirt Delta - Hitam (Tactical equipment) -->
+                    <div class="col-lg-4 col-md-6 product-item filter-tactical">
+                        <article class="product-card">
+                            <div class="product-img">
+                                <img src="assets/img/products/COMBAT SHIRT DELTA HITAM.jpeg" alt="Combat Shirt Delta - Hitam" loading="lazy">
+                            </div>
+                            <div class="product-body">
+                                <span class="product-category">Tactical equipment</span>
+                                <h3>Combat Shirt Delta</h3>
+                                <p>Bahan Badan Kain Scuba & Lengan Kain Twill. Komposisi Bahan: Polyester 93%, Spandex 7%. Warna Hitam. Ukuran S–XXXXL.</p>
+                                <button type="button" class="product-learn-more btn-open-product" data-product-id="combat-shirt-delta-hitam">
+                                    Learn More <i class="bi bi-arrow-right"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- End Product Item -->
+                     
+                    <!-- Item: Combat Shirt Delta - Coklat (Tactical equipment) -->
+                    <div class="col-lg-4 col-md-6 product-item filter-tactical">
+                        <article class="product-card">
+                            <div class="product-img">
+                                <img src="assets/img/products/COMBAT SHIRT DELTA COKLAT.jpeg" alt="Combat Shirt Delta - Coklat" loading="lazy">
+                            </div>
+                            <div class="product-body">
+                                <span class="product-category">Tactical equipment</span>
+                                <h3>Combat Shirt Delta</h3>
+                                <p>Bahan Badan Kain Scuba & Lengan Kain Twill. Komposisi Bahan: Polyester 93%, Spandex 7%. Warna Coklat. Ukuran S–XXXXL.</p>
+                                <button type="button" class="product-learn-more btn-open-product" data-product-id="combat-shirt-delta-coklat">
+                                    Learn More <i class="bi bi-arrow-right"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- End Product Item -->
+                    
+                    <!-- Item: Combat Shirt Delta - Kamuflase (Tactical equipment) -->
+                    <div class="col-lg-4 col-md-6 product-item filter-tactical">
+                        <article class="product-card">
+                            <div class="product-img">
+                                <img src="assets/img/products/COMBAT SHIRT DELTA LORENG.jpeg" alt="Combat Shirt Delta - Kamuflase" loading="lazy">
+                            </div>
+                            <div class="product-body">
+                                <span class="product-category">Tactical equipment</span>
+                                <h3>Combat Shirt Delta</h3>
+                                <p>Bahan Badan Kain Scuba & Lengan Kain Twill. Komposisi Bahan: Polyester 93%, Spandex 7%. Warna Kamuflase. Ukuran S–XXXXL.</p>
+                                <button type="button" class="product-learn-more btn-open-product" data-product-id="combat-shirt-delta-kamuflase">
+                                    Learn More <i class="bi bi-arrow-right"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- End Product Item -->
+
+                    <!-- Item: Sarung Tangan Tahan Panas T50 (Safety equipment) -->
+                    <div class="col-lg-4 col-md-6 product-item filter-safety">
+                        <article class="product-card">
+                            <div class="product-img">
+                                <img src="assets/img/products/SARUNG TANGAN TAHAN PANAS T50.jpeg" alt="Sarung Tangan Tahan Panas T50" loading="lazy">
+                            </div>
+                            <div class="product-body">
+                                <span class="product-category">Safety equipment</span>
+                                <h3>Sarung Tangan Tahan Panas T50</h3>
+                                <p>Komposisi Bahan: Kulit Sapi. Warna Hitam. Ukuran All Size.</p>
+                                <button type="button" class="product-learn-more btn-open-product" data-product-id="sarung-tangan-tahan-panas-t50">
+                                    Learn More <i class="bi bi-arrow-right"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- End Product Item -->
+
+                    <!-- Item: Sarung Tangan Tahan Panas T70 (Safety equipment) -->
+                    <div class="col-lg-4 col-md-6 product-item filter-safety">
+                        <article class="product-card">
+                            <div class="product-img">
+                                <img src="assets/img/products/SARUNG TANGAN TAHAN PANAS T70.jpeg" alt="Sarung Tangan Tahan Panas T70" loading="lazy">
+                            </div>
+                            <div class="product-body">
+                                <span class="product-category">Safety equipment</span>
+                                <h3>Sarung Tangan Tahan Panas T70</h3>
+                                <p>Komposisi Bahan: Premium Split Cowhide. Warna Coklat. Ukuran All Size.</p>
+                                <button type="button" class="product-learn-more btn-open-product" data-product-id="sarung-tangan-tahan-panas-t70">
+                                    Learn More <i class="bi bi-arrow-right"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- End Product Item -->
+
+                    <!-- Item: Sepatu Anti Panas RX25 -->
+                    <div class="col-lg-4 col-md-6 product-item filter-safety">
+                        <article class="product-card">
+                            <div class="product-img">
+                                <img src="assets/img/products/SEPATU ANTI PANAS RX25.jpeg" alt="Sepatu Anti Panas RX25" loading="lazy">
+                            </div>
+                            <div class="product-body">
+                                <span class="product-category">Safety equipment</span>
+                                <h3>Sepatu Anti Panas RX25</h3>
+                                <p>Komposisi Bahan: Leather, Outsole: Rubber. Warna Kuning dan Hitam. Ukuran 37–46.</p>
+                                <button type="button" class="product-learn-more btn-open-product" data-product-id="sepatu-anti-panas-rx25">
+                                    Learn More <i class="bi bi-arrow-right"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- End Product Item -->
+
+                    <!-- Item: Sepatu Anti Panas RX50 -->
+                    <div class="col-lg-4 col-md-6 product-item filter-safety">
+                        <article class="product-card">
+                            <div class="product-img">
+                                <img src="assets/img/products/SEPATU ANTI PANAS RX50.jpeg" alt="Sepatu Anti Panas RX50" loading="lazy">
+                            </div>
+                            <div class="product-body">
+                                <span class="product-category">Safety equipment</span>
+                                <h3>Sepatu Anti Panas RX50</h3>
+                                <p>Komposisi Bahan: Leather, Outsole: Rubber. Warna Kuning dan Hitam. Ukuran 37–46.</p>
+                                <button type="button" class="product-learn-more btn-open-product" data-product-id="sepatu-anti-panas-rx50">
+                                    Learn More <i class="bi bi-arrow-right"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- End Product Item -->
+
+                    <!-- Item: Pakaian Pemadam Kebakaran -->
+                    <div class="col-lg-4 col-md-6 product-item filter-safety">
+                        <article class="product-card">
+                            <div class="product-img">
+                                <img src="assets/img/products/PAKAIAN PEMADAM KEBAKARAN.jpeg" alt="Pakaian Pemadam Kebakaran" loading="lazy">
+                            </div>
+                            <div class="product-body">
+                                <span class="product-category">Safety equipment</span>
+                                <h3>Pakaian Pemadam Kebakaran</h3>
+                                <p>Komposisi Bahan: 93% New Nomex<sup>&reg;</sup> III-A Meta Aramid, 5% Kevlar<sup>&reg;</sup> Para Aramid, 2% Carbon Antistatic Fiber. Warna Kuning, Orange, Merah dan Navy. Ukuran XXL.</p>
+                                <button type="button" class="product-learn-more btn-open-product" data-product-id="pakaian-pemadam-kebakaran">
+                                    Learn More <i class="bi bi-arrow-right"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- End Product Item -->
+
+                    <!-- Item: Helm Pemadam Kebakaran -->
+                    <div class="col-lg-4 col-md-6 product-item filter-safety">
+                        <article class="product-card">
+                            <div class="product-img">
+                                <img src="assets/img/products/HELM PEMADAM KEBAKARAN.jpeg" alt="Helm Pemadam Kebakaran" loading="lazy">
+                            </div>
+                            <div class="product-body">
+                                <span class="product-category">Safety equipment</span>
+                                <h3>Helm Pemadam Kebakaran</h3>
+                                <p>Ketahanan Panas Cangkang maksimal 260°C. Daya Tahan Benturan maksimal 4.000N. Warna Merah dan Kuning. Ukuran XXL.</p>
+                                <button type="button" class="product-learn-more btn-open-product" data-product-id="helm-pemadam-kebakaran">
+                                    Learn More <i class="bi bi-arrow-right"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- End Product Item -->
+
+                    <!-- Item: Self Contained Breathing Apparatus -->
+                    <div class="col-lg-4 col-md-6 product-item filter-safety">
+                        <article class="product-card">
+                            <div class="product-img">
+                                <img src="assets/img/products/KAEN SCBA.jpeg" alt="Self Contained Breathing Apparatus" loading="lazy">
+                            </div>
+                            <div class="product-body">
+                                <span class="product-category">Safety equipment</span>
+                                <h3>Self Contained Breathing Apparatus</h3>
+                                <p>Merk KAEN. Type RHZK-6L. Volume 6 Liter. Tekanan Kerja 30 Mpa (300 Bar). Periode 35 – 45 menit. Bahan Silinder Baja.</p>
+                                <button type="button" class="product-learn-more btn-open-product" data-product-id="self-contained-breathing-apparatus">
+                                    Learn More <i class="bi bi-arrow-right"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- End Product Item -->
+
+                </div>
+                <!-- End Products Container -->
+
+            </div>
+
+        </section>
+        <!-- /Products Section -->
+
+        <!-- Modal Detail Produk -->
+        <div class="modal fade product-modal" id="productDetailModal" tabindex="-1" aria-labelledby="productDetailLabel" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                    <div class="modal-header border-bottom-0 pb-0">
+                        <div>
+                            <span class="product-modal-badge" id="modalBadgeCategory">Kategori</span>
+                            <h5 class="modal-title fw-bold" id="productDetailLabel">Nama Produk</h5>
+                        </div>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="overflow-hidden mb-3" style="border-radius: 10px;">
+                            <img src="" alt="" id="modalProductImage" class="img-fluid w-100" style="max-height: 1200px; object-fit: cover;">
+                        </div>
+                        <h6 class="fw-bold mb-2">Detail Spesifikasi Produk</h6>
+                        <div class="product-spec-table mb-3">
+                            <table class="table table-sm">
+                                <tbody id="modalProductSpecsTable"></tbody>
+                            </table>
+                        </div>
+                        <h6 class="fw-bold mb-2">Keterangan</h6>
+                        <ul id="modalProductNotes" class="product-notes"></ul>
+                    </div>
+                    <div class="modal-footer border-top-0 pt-0 justify-content-between">
+                        <a href="#" id="modalProductWhatsapp" target="_blank" rel="noopener noreferrer" class="btn btn-theme-primary">
+                            <i class="bi bi-whatsapp me-1"></i> Pesan / Hubungi Admin
+                        </a>
+                        <!-- <button type="button" class="btn btn-outline-secondary rounded-pill px-4" data-bs-dismiss="modal">Tutup</button> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- /Modal Detail Produk -->
 
         <!-- Testimonials Section -->
         <section id="testimonials" class="testimonials section light-background">
@@ -630,18 +1045,15 @@
                                     <i class="bi bi-star-fill"></i>
                                     <i class="bi bi-star-fill"></i>
                                 </div>
-                                <p>
-                                    <b>Layanan Profesional dan Berkualitas!</b><br>
-                                    Sangat puas dengan produk dan layanan PT Kinerja Lintas Nusantara. Peralatan yang kami terima sangat berkualitas dan sesuai dengan kebutuhan operasional kami. Pelayanan ramah dan selalu siap membantu kapan saja. Terima kasih!
-                                </p>
+                                <p><b>Layanan Profesional dan Berkualitas!</b><br>
+                                    Sangat puas dengan produk dan layanan PT Kinerja Lintas Nusantara. Peralatan yang kami terima sangat berkualitas dan sesuai dengan kebutuhan operasional kami. Pelayanan ramah dan selalu siap membantu kapan saja. Terima kasih!</p>
                                 <div class="profile mt-auto">
                                     <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
                                     <h3>Saul Goodman</h3>
-                                    <h4>Ceo &amp; Founder</h4>
+                                    <h4>Ceo & Founder</h4>
                                 </div>
                             </div>
                         </div>
-                        <!-- End testimonial item -->
 
                         <div class="swiper-slide">
                             <div class="testimonial-item">
@@ -652,18 +1064,15 @@
                                     <i class="bi bi-star-fill"></i>
                                     <i class="bi bi-star-fill"></i>
                                 </div>
-                                <p>
-                                    <b>Solusi Navigasi yang Terbaik!</b><br>
-                                    Kami menggunakan sistem navigasi mereka dan hasilnya sangat memuaskan. Teknologi mutakhir yang mereka tawarkan benar-benar membantu meningkatkan efisiensi kerja kami. Sangat direkomendasikan!
-                                </p>
+                                <p><b>Solusi Navigasi yang Terbaik!</b><br>
+                                    Kami menggunakan sistem navigasi mereka dan hasilnya sangat memuaskan. Teknologi mutakhir yang mereka tawarkan benar-benar membantu meningkatkan efisiensi kerja kami. Sangat direkomendasikan!</p>
                                 <div class="profile mt-auto">
                                     <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
                                     <h3>Sara Wilsson</h3>
-                                    <h4>Ceo &amp; Founder</h4>
+                                    <h4>Ceo & Founder</h4>
                                 </div>
                             </div>
                         </div>
-                        <!-- End testimonial item -->
 
                         <div class="swiper-slide">
                             <div class="testimonial-item">
@@ -674,10 +1083,8 @@
                                     <i class="bi bi-star-fill"></i>
                                     <i class="bi bi-star-fill"></i>
                                 </div>
-                                <p>
-                                    <b>Mitra yang Dapat Diandalkan!</b><br>
-                                    PT Kinerja Lintas Nusantara selalu memberikan solusi yang inovatif dan tepat waktu. Kami sangat menghargai komitmen mereka dalam menyediakan peralatan terbaik untuk kebutuhan kami. Kerja sama yang luar biasa!
-                                </p>
+                                <p><b>Mitra yang Dapat Diandalkan!</b><br>
+                                    PT Kinerja Lintas Nusantara selalu memberikan solusi yang inovatif dan tepat waktu. Kami sangat menghargai komitmen mereka dalam menyediakan peralatan terbaik untuk kebutuhan kami. Kerja sama yang luar biasa!</p>
                                 <div class="profile mt-auto">
                                     <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
                                     <h3>Jena Karlis</h3>
@@ -685,7 +1092,6 @@
                                 </div>
                             </div>
                         </div>
-                        <!-- End testimonial item -->
 
                         <div class="swiper-slide">
                             <div class="testimonial-item">
@@ -696,10 +1102,8 @@
                                     <i class="bi bi-star-fill"></i>
                                     <i class="bi bi-star-fill"></i>
                                 </div>
-                                <p>
-                                    <b>Pelayanan yang Cepat dan Memuaskan!</b><br>
-                                    Dukungan 24/7 mereka benar-benar membantu kami di saat mendesak. Respons cepat, solusi tepat, dan tim yang sangat profesional. Tidak ada keraguan untuk bekerja sama dengan mereka lagi di masa depan!
-                                </p>
+                                <p><b>Pelayanan yang Cepat dan Memuaskan!</b><br>
+                                    Dukungan 24/7 mereka benar-benar membantu kami di saat mendesak. Respons cepat, solusi tepat, dan tim yang sangat profesional. Tidak ada keraguan untuk bekerja sama dengan mereka lagi di masa depan!</p>
                                 <div class="profile mt-auto">
                                     <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
                                     <h3>Matt Brandon</h3>
@@ -707,7 +1111,6 @@
                                 </div>
                             </div>
                         </div>
-                        <!-- End testimonial item -->
 
                         <div class="swiper-slide">
                             <div class="testimonial-item">
@@ -718,10 +1121,8 @@
                                     <i class="bi bi-star-fill"></i>
                                     <i class="bi bi-star-fill"></i>
                                 </div>
-                                <p>
-                                    <b>Keamanan sangat Terjamin dengan Peralatan Canggih!</b><br>
-                                    Produk keamanan yang kami beli benar-benar luar biasa. Instalasinya rapi dan mudah digunakan. Tim teknis juga sangat kompeten dan profesional. Perusahaan ini patut diacungi jempol!
-                                </p>
+                                <p><b>Keamanan sangat Terjamin dengan Peralatan Canggih!</b><br>
+                                    Produk keamanan yang kami beli benar-benar luar biasa. Instalasinya rapi dan mudah digunakan. Tim teknis juga sangat kompeten dan profesional. Perusahaan ini patut diacungi jempol!</p>
                                 <div class="profile mt-auto">
                                     <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
                                     <h3>John Larson</h3>
@@ -729,7 +1130,6 @@
                                 </div>
                             </div>
                         </div>
-                        <!-- End testimonial item -->
 
                     </div>
                     <div class="swiper-pagination"></div>
@@ -761,7 +1161,6 @@
                             <p class="text-center">Ruko Plaza de Lumina Blok A10 Jl. Outer Ring Road <br> Kel. Duri Kosambi, Kec. Cengkareng, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta</p>
                         </div>
                     </div>
-                    <!-- End Info Item -->
 
                     <div class="col-lg-3 col-md-6">
                         <div class="info-item d-flex flex-column justify-content-center align-items-center"
@@ -771,7 +1170,6 @@
                             <p>021 23095400</p>
                         </div>
                     </div>
-                    <!-- End Info Item -->
 
                     <div class="col-lg-3 col-md-6">
                         <div class="info-item d-flex flex-column justify-content-center align-items-center"
@@ -781,7 +1179,6 @@
                             <p>nusantarakinerjalintas@yahoo.com</p>
                         </div>
                     </div>
-                    <!-- End Info Item -->
 
                 </div>
 
@@ -792,7 +1189,6 @@
                             frameborder="0" style="border:0; width: 100%; height: 400px;" allowfullscreen=""
                             loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                     </div>
-                    <!-- End Google Maps -->
 
                     <div class="col-lg-6">
                         <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up"
@@ -830,7 +1226,6 @@
                             </div>
                         </form>
                     </div>
-                    <!-- End Contact Form -->
 
                 </div>
 
@@ -911,6 +1306,274 @@
 
     <!-- Main JS File -->
     <script src="assets/js/main.js"></script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const PRODUCT_DETAILS = {
+            'combat-shirt-delta-hijau-army': {
+                title: 'Combat Shirt Delta',
+                category: 'Tactical equipment',
+                image: 'assets/img/products/COMBAT SHIRT DELTA HIJAU ARMY.jpeg',
+                specs: [
+                    { label: 'Nama Produk', value: 'Combat Shirt Delta' },
+                    { label: 'Bahan Bagian Badan', value: 'Kain Scuba' },
+                    { label: 'Bahan Bagian Lengan', value: 'Kain Twill' },
+                    { label: 'Komposisi Bahan', value: 'Polyester 93% dan Spandex 7%' },
+                    { label: 'Warna', value: 'Hijau Army' },
+                    { label: 'Ukuran', value: 'S, M, L, XL, XXL, XXXL dan XXXXL' }
+                ],
+                notes: [
+                    'Produk ini bisa dicustom sesuai dengan keinginan user.',
+                    'Untuk pemesanan silahkan menghubungi admin kami.'
+                ]
+            },
+            'combat-shirt-delta-hitam': {
+                title: 'Navigasi & Dukungan Taktis',
+                category: 'Tactical equipment',
+                image: 'assets/img/products/COMBAT SHIRT DELTA HITAM.jpeg',
+                specs: [
+                    { label: 'Nama Produk', value: 'Combat Shirt Delta' },
+                    { label: 'Bahan Bagian Badan', value: 'Kain Scuba' },
+                    { label: 'Bahan Bagian Lengan', value: 'Kain Twill' },
+                    { label: 'Komposisi Bahan', value: 'Polyester 93% dan Spandex 7%' },
+                    { label: 'Warna', value: 'HITAM' },
+                    { label: 'Ukuran', value: 'S, M, L, XL, XXL, XXXL dan XXXXL' }
+                ],
+                notes: [
+                    'Produk ini bisa dicustom sesuai dengan keinginan user.',
+                    'Untuk pemesanan silahkan menghubungi admin kami.'
+                ]
+            },
+            'combat-shirt-delta-coklat': {
+                title: 'Perlengkapan Khusus Lapangan',
+                category: 'Tactical equipment',
+                image: 'assets/img/products/COMBAT SHIRT DELTA COKLAT.jpeg',
+                specs: [
+                    { label: 'Nama Produk', value: 'Combat Shirt Delta' },
+                    { label: 'Bahan Bagian Badan', value: 'Kain Scuba' },
+                    { label: 'Bahan Bagian Lengan', value: 'Kain Twill' },
+                    { label: 'Komposisi Bahan', value: 'Polyester 93% dan Spandex 7%' },
+                    { label: 'Warna', value: 'COKLAT' },
+                    { label: 'Ukuran', value: 'S, M, L, XL, XXL, XXXL dan XXXXL' }
+                ],
+                notes: [
+                    'Produk ini bisa dicustom sesuai dengan keinginan user.',
+                    'Untuk pemesanan silahkan menghubungi admin kami.'
+                ]
+            },
+            'combat-shirt-delta-kamuflase': {
+                title: 'Perlengkapan Khusus Lapangan',
+                category: 'Tactical equipment',
+                image: 'assets/img/products/COMBAT SHIRT DELTA LORENG.jpeg',
+                specs: [
+                    { label: 'Nama Produk', value: 'Combat Shirt Delta' },
+                    { label: 'Bahan Bagian Badan', value: 'Kain Scuba' },
+                    { label: 'Bahan Bagian Lengan', value: 'Kain Twill' },
+                    { label: 'Komposisi Bahan', value: 'Polyester 93% dan Spandex 7%' },
+                    { label: 'Warna', value: 'KAMUFLASE' },
+                    { label: 'Ukuran', value: 'S, M, L, XL, XXL, XXXL dan XXXXL' }
+                ],
+                notes: [
+                    'Produk ini bisa dicustom sesuai dengan keinginan user.',
+                    'Untuk pemesanan silahkan menghubungi admin kami.'
+                ]
+            },
+            'sarung-tangan-tahan-panas-t50': {
+                title: 'Sarung Tangan Tahan Panas T50',
+                category: 'Safety equipment',
+                image: 'assets/img/products/SARUNG TANGAN TAHAN PANAS T50.jpeg',
+                specs: [
+                    { label: 'Nama Produk', value: 'Sarung Tangan Tahan Panas T50' },
+                    { label: 'Material', value: 'Kulit Sapi' },
+                    { label: 'Warna', value: 'HITAM' },
+                    { label: 'Ukuran', value: 'ALL SIZE' }
+                ],
+                notes: [
+                    'Untuk pemesanan silahkan menghubungi admin kami.'
+                ]
+            },
+            'sarung-tangan-tahan-panas-t70': {
+                title: 'Sarung Tangan Tahan Panas T70',
+                category: 'Safety equipment',
+                image: 'assets/img/products/SARUNG TANGAN TAHAN PANAS T70.jpeg',
+                specs: [
+                    { label: 'Nama Produk', value: 'Sarung Tangan Tahan Panas T70' },
+                    { label: 'Material', value: 'Premium Split Cowhide' },
+                    { label: 'Warna', value: 'COKLAT' },
+                    { label: 'Ukuran', value: 'ALL SIZE' }
+                ],
+                notes: [
+                    'Untuk pemesanan silahkan menghubungi admin kami.'
+                ]
+            },
+            'sepatu-anti-panas-rx25': {
+                title: 'Sepatu Anti Panas RX25',
+                category: 'Safety equipment',
+                image: 'assets/img/products/SEPATU ANTI PANAS RX25.jpeg',
+                specs: [
+                    { label: 'Nama Produk', value: 'Sepatu Anti Panas RX25' },
+                    { label: 'Material', value: 'NATURAL RUBBER, STEEL TOE DAN STEEL MIDSOLE' },
+                    { label: 'Fitur', value: 'Menghambat Nyala Api, Anti Slip, Anti Korosi' },
+                    { label: 'Warna', value: 'KUNING DAN HITAM' },
+                    { label: 'Ukuran', value: '37-46' }
+                ],
+                notes: [
+                    'Untuk pemesanan silahkan menghubungi admin kami.'
+                ]
+            },
+            'sepatu-anti-panas-rx50': {
+                title: 'Sepatu Anti Panas RX50',
+                category: 'Safety equipment',
+                image: 'assets/img/products/SEPATU ANTI PANAS RX50.jpeg',
+                specs: [
+                    { label: 'Nama Produk', value: 'Sepatu Anti Panas RX50' },
+                    { label: 'Material', value: 'KULIT DAN KARET' },
+                    { label: 'Fitur', value: 'Menghambat Nyala Api, Anti Slip, Anti Korosi' },
+                    { label: 'Warna', value: 'COKLAT' },
+                    { label: 'Ukuran', value: '37-46' }
+                ],
+                notes: [
+                    'Untuk pemesanan silahkan menghubungi admin kami.'
+                ]
+            },
+            'pakaian-pemadam-kebakaran': {
+                title: 'Pakaian Pemadam Kebakaran',
+                category: 'Safety equipment',
+                image: 'assets/img/products/PAKAIAN PEMADAM KEBAKARAN.jpeg',
+                specs: [
+                    { label: 'Nama Produk', value: 'Pakaian Pemadam Kebakaran' },
+                    { label: 'Material', value: '93% New Nomex® III-A Meta Aramid, 5% Kevlar® Para Aramid, 2% Carbon Antistatic Fiber' },
+                    { label: 'Fitur', value: 'Tahan Api, Anti Statis, Tahan Minyak dan Menolak Air' },
+                    { label: 'Warna', value: 'KUNING, ORANGE, MERAH DAN NAVY' },
+                    { label: 'Ukuran', value: 'XXL' }
+                ],
+                notes: [
+                    'Untuk pemesanan silahkan menghubungi admin kami.'
+                ]
+            },
+            'helm-pemadam-kebakaran': {
+                title: 'Helm Pemadam Kebakaran',
+                category: 'Safety equipment',
+                image: 'assets/img/products/HELM PEMADAM KEBAKARAN.jpeg',
+                specs: [
+                    { label: 'Nama Produk', value: 'Helm Pemadam Kebakaran' },
+                    { label: 'Bahan Cangkang', value: 'Polyetherimide (PEI)' },
+                    { label: 'Bahan Visor', value: 'Polycarbonate' },
+                    { label: 'Bahan Inner', value: 'Busa EVA' },
+                    { label: 'Bahan Pelindung Leher', value: 'Kain tahan api berbentuk selendang belakang' },
+                    { label: 'Ketahanan Panas Cangkang', value: 'Maksimal hingga 260°C' },
+                    { label: 'Daya Tahan Benturan', value: 'Maksimal hingga 4.000N' },
+                    { label: 'Sistem Fitting', value: 'Suspensi fastrack dengan tali dan dagu katun, koneksi segitiga, tombol pelepas cepat dan ukuran dapat diatur (54–64)' },
+                    { label: 'Reflektif / Strip', value: 'REFLECTIVE TAPE dari SCOTCHLITE yang bersinar di gelap dipasang sisi helm' },
+                    { label: 'Fitur', value: `Material Tahan Panas: Terbuat dari bahan Komposit berkualitas tinggi (seperti FIBERGLASS atau TERMOPLASTIK berkinerja tinggi) yang tahan terhadap suhu ekstrem dan api.
+                        <br><br>
+                        Pelindung Wajah (VISOR): Dilengkapi dengan kaca pelindung transparan atau berwarna gelap yang tahan panas dan benturan, memberikan perlindungan terhadap panas radiasi, percikan api, dan puing.
+                        <br><br>
+                        Lapisan Dalam (INNER LINER): Menggunakan busa tahan panas dan sistem suspensi internal untuk menyerap benturan dan menjaga kenyamanan.
+                        <br><br>
+                        Strap Pengikat: Tali dagu yang kuat dan dapat diatur memastikan helm tetap kokoh di kepala pemakai dalam berbagai posisi.
+                        <br><br>
+                        Desain Ergonomis: Bentuk helm dirancang untuk menyesuaikan kontur kepala dan memungkinkan penggunaan alat pelindung tambahan seperi masker SCBA (SELF CONTAINED BREATHING APPARATUS).` },
+                    { label: 'Warna', value: 'MERAH DAN KUNING' },
+                    { label: 'Ukuran', value: 'XXL' }
+                ],
+                notes: [
+                    'Untuk pemesanan silahkan menghubungi admin kami.'
+                ]
+            },
+            'self-contained-breathing-apparatus': {
+                title: 'Self Contained Breathing Apparatus',
+                category: 'Safety equipment',
+                image: 'assets/img/products/KAEN SCBA.jpeg',
+                specs: [
+                    { label: 'Nama Produk', value: 'Self Contained Breathing Apparatus' },
+                    { label: 'Merk', value: 'KAEN' },
+                    { label: 'Type', value: 'RHZK-6L' },
+                    { label: 'Volume', value: '6 Liter' },
+                    { label: 'Tekanan Kerja', value: '30 Mpa (300 Bar)' },
+                    { label: 'Periode', value: '35 – 45 menit' },
+                    { label: 'Bahan Silinder', value: 'Baja' }
+                ],
+                notes: [
+                    'Untuk pemesanan silahkan menghubungi admin kami.'
+                ]
+            }
+        };
+
+        // 1. Filter Kategori Produk
+        const filterButtons = document.querySelectorAll('.products-filters li');
+        const productItems = document.querySelectorAll('.product-item');
+
+        filterButtons.forEach(btn => {
+            function applyFilter() {
+                filterButtons.forEach(item => {
+                    item.classList.remove('filter-active');
+                    item.setAttribute('aria-selected', 'false');
+                });
+                btn.classList.add('filter-active');
+                btn.setAttribute('aria-selected', 'true');
+
+                const filterValue = btn.getAttribute('data-filter');
+                productItems.forEach(card => {
+                    if (filterValue === '*' || card.classList.contains(filterValue)) {
+                        card.classList.remove('is-hidden');
+                    } else {
+                        card.classList.add('is-hidden');
+                    }
+                });
+
+                if (typeof AOS !== 'undefined') {
+                    AOS.refresh();
+                }
+            }
+
+            btn.addEventListener('click', applyFilter);
+            btn.addEventListener('keydown', function (e) {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    applyFilter();
+                }
+            });
+        });
+
+        // 2. Modal Detail Produk
+        const detailModalEl = document.getElementById('productDetailModal');
+        const detailModal = detailModalEl ? new bootstrap.Modal(detailModalEl) : null;
+
+        document.querySelectorAll('.btn-open-product').forEach(trigger => {
+            trigger.addEventListener('click', function () {
+                const id = this.getAttribute('data-product-id');
+                const data = PRODUCT_DETAILS[id];
+                if (!data || !detailModal) return;
+
+                document.getElementById('modalBadgeCategory').textContent = data.category;
+                document.getElementById('productDetailLabel').textContent = data.title;
+
+                const imgEl = document.getElementById('modalProductImage');
+                imgEl.src = data.image;
+                imgEl.alt = data.title;
+
+                const specsBody = document.getElementById('modalProductSpecsTable');
+                specsBody.innerHTML = data.specs
+                    .map(item => `<tr><th scope="row">${item.label}</th><td>: ${item.value}</td></tr>`)
+                    .join('');
+
+                const notesList = document.getElementById('modalProductNotes');
+                notesList.innerHTML = data.notes
+                    .map(note => `<li>${note}</li>`)
+                    .join('');
+
+                const waMessage = encodeURIComponent(
+                    `Halo Admin PT Kinerja Lintas Nusantara, saya tertarik dan ingin memesan produk "${data.title}" (${data.category}).`
+                );
+                document.getElementById('modalProductWhatsapp').href =
+                    `https://wa.me/?phone=%2B6285767113554&text=${waMessage}`;
+
+                detailModal.show();
+            });
+        });
+    });
+    </script>
 
 </body>
 
